@@ -1,0 +1,9 @@
+{
+  "name": "qa-plugin",
+  "description": "QA automation toolkit: test generation, bug reporting, regression analysis, response shape validation, severity enforcement, and session QA summaries.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Filip Jovanovski",
+    "email": "filip.jovanovski@testdevlab.com"
+  }
+}

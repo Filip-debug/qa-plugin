@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "discord": {
+      "command": "discord-mcp",
+      "env": {
+        "DISCORD_TOKEN": "${DISCORD_BOT_TOKEN}"
+      }
+    }
+  }
+}
